@@ -5157,7 +5157,7 @@
   "sous": "4 routines pour bien commencer janvier",
   "desc": "Retour à l’école après les fêtes, mon objectif de l’année, jouer dehors l’hiver, mes petites victoires. Outil gratuit du mois de janvier 2027.",
   "code": "MOIS-2701",
-  "futur": true,
+  "futur": false,
   "fichiers": [
    "Outils gratuits Filodie/Couleur/Filodie_MOIS-2701_Une_nouvelle_année_un_nouveau_fil.pdf",
    "Outils gratuits Filodie/Noir et blanc/Filodie_MOIS-2701_Une_nouvelle_année_un_nouveau_fil_NB.pdf"
@@ -6365,12 +6365,12 @@
   "id": "lot-toutes-les-trousses",
   "type": "lot_tout",
   "groupe": "Lots",
-  "titre": "Toutes les trousses : édition novembre 2026",
-  "sous": "Édition novembre 2026 · 111 trousses et 5 éditions",
+  "titre": "Toutes les trousses : édition décembre 2026",
+  "sous": "Édition décembre 2026 · 111 trousses et 5 éditions",
   "prix": 75.0,
-  "sous_en": "November 2026 edition · 111 toolkits and 5 editions",
-  "desc": "La trousse principale, les 30 trousses spécialisées, les 48 trousses de la Collection, les 32 outils d’intervention, d’études et de stage, et les 5 éditions. Édition de novembre 2026 : les trousses créées d’ici la fin du mois s’ajoutent à votre téléchargement ; celles créées à partir du 1er décembre 2026 sont vendues séparément.",
-  "desc_en": "The main toolkit, the 30 specialized toolkits, the 48 Collection toolkits, the 32 intervention, study and internship tools, and the 5 editions. November 2026 edition: toolkits created before the end of the month are added to your download; those created from December 1, 2026 on are sold separately.",
+  "sous_en": "December 2026 edition · 111 toolkits and 5 editions",
+  "desc": "La trousse principale, les 30 trousses spécialisées, les 48 trousses de la Collection, les 32 outils d’intervention, d’études et de stage, et les 5 éditions. Édition de décembre 2026 : les trousses créées d’ici la fin du mois s’ajoutent à votre téléchargement ; celles créées à partir du 1er janvier 2027 sont vendues séparément.",
+  "desc_en": "The main toolkit, the 30 specialized toolkits, the 48 Collection toolkits, the 32 intervention, study and internship tools, and the 5 editions. December 2026 edition: toolkits created before the end of the month are added to your download; those created from January 1, 2027 on are sold separately.",
   "fichiers": [],
   "contient": [
    "trousse-principale",
@@ -6490,19 +6490,19 @@
    "edition-edition_intimidation",
    "edition-edition_anxiete"
   ],
-  "payhip": "cywQA",
-  "payhip_en": "cywQA",
-  "titre_en": "All the toolkits: November 2026 edition",
+  "payhip": "TZojt",
+  "payhip_en": "TZojt",
+  "titre_en": "All the toolkits: December 2026 edition",
   "valeur": 693.0
  },
  {
   "id": "lot-mega",
   "type": "mega",
   "groupe": "Lots",
-  "titre": "Tout Filodie : édition novembre 2026",
-  "sous": "Édition novembre 2026",
-  "desc": "Tout le catalogue payant de Filodie : les 111 trousses, les 5 éditions, les 178 cahiers visuels, les affiches murales, les jeux, les routines visuelles, les cahiers de détective, le Grand livre et le bottin régional. Édition de novembre 2026 : les nouveautés créées d’ici la fin du mois s’ajoutent à votre téléchargement ; celles créées à partir du 1er décembre 2026 sont vendues séparément. Les outils gratuits restent offerts à tout le monde.",
-  "desc_en": "Filodie’s entire paid catalogue: all 111 toolkits, the 5 editions, the 178 visual workbooks, the wall posters, the games, the visual routines, the detective notebooks, the SCC Handbook and the regional directory. November 2026 edition: new products created before the end of the month are added to your download; those created from December 1, 2026 on are sold separately. The free tools remain available to everyone.",
+  "titre": "Tout Filodie : édition décembre 2026",
+  "sous": "Édition décembre 2026",
+  "desc": "Tout le catalogue payant de Filodie : les 111 trousses, les 5 éditions, les 178 cahiers visuels, les affiches murales, les jeux, les routines visuelles, les cahiers de détective, le Grand livre et le bottin régional. Édition de décembre 2026 : les nouveautés créées d’ici la fin du mois s’ajoutent à votre téléchargement ; celles créées à partir du 1er janvier 2027 sont vendues séparément. Les outils gratuits restent offerts à tout le monde.",
+  "desc_en": "Filodie’s entire paid catalogue: all 111 toolkits, the 5 editions, the 178 visual workbooks, the wall posters, the games, the visual routines, the detective notebooks, the SCC Handbook and the regional directory. December 2026 edition: new products created before the end of the month are added to your download; those created from January 1, 2027 on are sold separately. The free tools remain available to everyone.",
   "fichiers": [],
   "contient": [
    "trousse-principale",
@@ -6838,10 +6838,10 @@
    "bottin-regional"
   ],
   "prix": 149.0,
-  "payhip": "dZ02M",
-  "payhip_en": "dZ02M",
-  "sous_en": "November 2026 edition",
-  "titre_en": "All of Filodie: November 2026 edition",
+  "payhip": "dW6P8",
+  "payhip_en": "dW6P8",
+  "sous_en": "December 2026 edition",
+  "titre_en": "All of Filodie: December 2026 edition",
   "valeur": 1468.0
  }
 ]
